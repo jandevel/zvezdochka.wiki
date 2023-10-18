@@ -1,1 +1,15 @@
-Welcome to the zvezdochka wiki!
+## Project Notes
+- [Project Objective](https://github.com/jandevel/zvezdochka/wiki/Project-Objective)
+- [Roadmap](https://github.com/jandevel/zvezdochka/wiki/Roadmap)
+
+## Infrastructure
+- [Tech Stack](https://github.com/jandevel/zvezdochka/wiki/Tech-Stack)
+- [Git Conventions](https://github.com/jandevel/zvezdochka/wiki/Git-Conventions)
+
+## Website structure
+- [Components](https://github.com/jandevel/zvezdochka/wiki/Components)
+- [Pages](https://github.com/jandevel/zvezdochka/wiki/Pages)
+
+## Frontend
+
+## Backend
