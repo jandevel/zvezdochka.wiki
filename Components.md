@@ -1,4 +1,6 @@
 ## Components
+[Header Image](https://github.com/jandevel/zvezdochka/wiki/Components-Header-Image)
+
 ### Navigation bar
 - Logo (Bicycle Club "Zvezdochka")
 - Navigation
@@ -27,7 +29,7 @@
         - Load Event
 - Log in
 
-### Picture
+### Header Image
 The static picture (later different for each page)
 
 ### Statistics
