@@ -39,3 +39,8 @@ CREATE TABLE gpx_tracks (
     gpx_data GEOMETRY(LINESTRING, 4326)
 );
 ```
+
+Get all GPX tracks in GEOJSON format
+```sql
+SELECT ST_AsGeoJSON(gpx_data) AS track FROM gpx_tracks;
+```

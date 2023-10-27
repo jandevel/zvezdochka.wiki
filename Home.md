@@ -11,9 +11,11 @@
 - [Pages](https://github.com/jandevel/zvezdochka/wiki/Pages)
 
 ## Frontend
+- [Environment Configuration](https://github.com/jandevel/zvezdochka/wiki/Frontend-Environment)
 - [Leaflet](https://github.com/jandevel/zvezdochka/wiki/Leaflet)
 
 ## Backend
+- [Environment Configuration](https://github.com/jandevel/zvezdochka/wiki/Backend-Environment)
 
 ## Database
 - [Database](https://github.com/jandevel/zvezdochka/wiki/Database)
