@@ -11,6 +11,11 @@
 - [Pages](https://github.com/jandevel/zvezdochka/wiki/Pages)
 
 ## Frontend
+- [Leaflet](https://github.com/jandevel/zvezdochka/wiki/Leaflet)
 
 ## Backend
-backend
+
+## Database
+- [Database](https://github.com/jandevel/zvezdochka/wiki/Database)
+- [Database queries](https://github.com/jandevel/zvezdochka/wiki/Database-Queries)
+- [Loading GPX tracks](https://github.com/jandevel/zvezdochka/wiki/Database-Load-GPX)
