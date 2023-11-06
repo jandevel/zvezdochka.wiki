@@ -1,33 +1,27 @@
 ## Components
 [Header Image](https://github.com/jandevel/zvezdochka/wiki/Components-Header-Image)
 
-### Navigation bar
+### Logo (shown on all pages)
 - Logo (Bicycle Club "Zvezdochka")
-- Navigation
-    - Cycling
-        - One-Day Rides
-        - Multi-Day Tours
-        - Long-Haul Expeditions
-    - Travel & Hiking
-        - One-Day Walks
-        - Multi-Day Travels
-        - Long-Haul Adventures
-    - Routes
-        - Cycling Routes
-        - Travel Routes
-    - Photo Map
-    - Gallery
-        - Best Pictures
-        - Albums (like google photo albums)
-        - Random Slideshow
-    - Other
-        - Bikes & Gear
-        - Statistics
-        - Weather (embed from another site)
-    - Admin Panel
-        - Yearly Albums
-        - Load Event
-- Log in
+
+### Navigation Menu (shown on all pages)
+- Events -> Event Details
+- Routes
+- Photo Map
+- Gallery
+    - Best Pictures (Favorite)
+    - Albums -> Album Details
+    - Random Slideshow
+- Other
+    - Bikes & Gear
+    - Statistics
+    - Weather (embed from another site)
+- Admin Panel
+    - Yearly Albums
+    - Load Event
+
+### Authentication (shown on all pages)
+- Log in circle
 
 ### Header Image
 The static picture (later different for each page)
@@ -44,24 +38,13 @@ Use chain from patagonia site
 - Email
 - Instagram
 
-### Event Card
+### Event Card (clickable)
 Use colors for Types
 - Picture
 - Event Name
 - Date (or date period)
 - Type 1 (Cycling or Travel & Hiking)
 - Type 2 (One-Day Rides, Multi-Day Tours, Long-Haul Expeditions, One-Day Walks, Multi-Day Travels, Long-Haul Adventures)
-- Event link
+- Statistics
 
-### Cycling Event Card
-Parent: Event Card
-- Distance
-- Elevation Gain
-- Average Speed
-- 
-
-### Travel Event Card
-
-### Photo Album
-
-### Carousel
+### Gallery

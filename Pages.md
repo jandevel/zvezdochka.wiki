@@ -1,13 +1,21 @@
 ## Pages
-### Home
-- Navigation bar
+### Events
+- Navigation Menu
 - Picture
-- Statistics (depends on button pressed)
+- Filters
+    - Event type
+        - All events
+        - Cycling
+        - Travel & Hiking
+    - Duration type
+        - One-Day
+        - Multi-Day
+        - Long-Haul
+    - Year
+- Statistics (depends on filter)
 - Three activity buttons
-    - All events
-    - Cycling
-    - Travel & Hiking
-- Last 10 events (if Cycling or Travel & Hiking button is pressed, show last 10 events of this type)
+
+- All events (if Cycling or Travel & Hiking button is pressed, show last 10 events of this type)
 - Footer
 
 ### Cycling
