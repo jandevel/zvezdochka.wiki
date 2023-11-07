@@ -6,7 +6,7 @@
 
 ## PoC
 **Deployment:**
-    - Website is deployed locally
+- Website is deployed locally
 
 **Implementation of the following pages:**
 - Events
@@ -55,36 +55,39 @@
 
 ## Version 1.0.0
 **Deployment:**
-    - CI/CD
+- CI/CD
 
 **Implementation of the following pages:**
-    - Other -> Bikes & Gear
-    - Gallery -> Best Pictures
-    - Admin Panel -> Yearly Albums
-    - Other -> Weather (embed from another site)
-    - Other -> Statistics (basic)   
+- Other -> Bikes & Gear
+- Gallery -> Best Pictures
+- Admin Panel -> Yearly Albums
+- Other -> Weather (embed from another site)
+- Other -> Statistics (basic)   
 
 **Improvement of the following pages:**
-    - Photo Map (design page and add filters)
-    - Image Carousel
-        - Set album cover picture
-        - Set Favorite
-        - Set access level
+- Photo Map (design page and add filters)
+- Image Carousel
+    - Set album cover picture
+    - Set Favorite
+    - Set access level
 
 **Functionality:**
-    - Set personal favorite pictures
-    - Set access level for pictures
-    responsiveness
+- Set personal favorite pictures
+- Set access level for pictures
+- Responsive design
 
 **Content:**
-    - All events are loaded
+- All events are loaded
 
 ## Version 2.0.0 
 **Deployment:**
-    -
-   
+- Placeholder
+
+**Implementation of the following pages:**
+- Maintenance Log
+
 **Improvement of the following pages:**
-    - Other -> Statistics (advanced)
+- Other -> Statistics (advanced)
 
 **Functionality:**
-    -     maintance journal
+- Placeholder
