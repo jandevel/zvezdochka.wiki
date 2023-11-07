@@ -1,5 +1,4 @@
 ## Project Notes
-- [Project Objective](https://github.com/jandevel/zvezdochka/wiki/Project-Objective)
 - [Roadmap](https://github.com/jandevel/zvezdochka/wiki/Roadmap)
 
 ## Infrastructure
