@@ -19,6 +19,7 @@
 - Admin Panel
     - Yearly Albums
     - Load Event
+    - Maintenance Log
 
 ### Authentication (shown on all pages)
 - Log in circle

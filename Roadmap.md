@@ -11,16 +11,19 @@
 **Implementation of the following pages:**
 - Events
 - Event Details (except of the image labels on the map)
-- Routes (basic view, Canada and US only)
+- Routes (basic view - only map, Canada and US only)
 - Image Carousel (basic, only pictures)
 - Gallery -> Albums (like google photo albums)
 - Albums -> Album Details
-- Admin Panel -> Load Event page
-- Under Construction placeholder
+- Admin Panel -> Load Event
+- Under Construction
 
 **Functionality:**
 - Event cards load pictures and information from the database
 - Statistics load information from the database
+- Filters for the Events page
+- Filters for the Gallery -> Albums page
+- Ability to upload an Event from the Admin Panel
 
 **Content:**   
 - All Canadian and US events are loaded
@@ -31,11 +34,13 @@
 
 **Implementation of the following pages:**
 - Photo Map (basic view, Canada and US only)
+- Gallery -> Best Pictures
 - Gallery -> Random Slideshow
 
 **Improvement of the following pages:**
-- Event Details (add image labels on the map)
-- Routes (design page and add filters)
+- Event Details 
+    - Add image labels on the map
+- Routes (TODO: design page structure and functionality)
 - Image Carousel
     - Date
     - Description
@@ -43,12 +48,18 @@
     - Map
     - Metadata
     - Access level (admin only)
+        - Everyone
+        - Friends
+        - Family
+        - Private
 
 **Functionality:**
 - Authentication
 - SSL is configured for the website
 - Pagination for the Events page   
 - Set album cover picture 
+- Set access level for pictures
+- Set the best pictures (personal favorite)
 
 **Content:**   
 - Add Belarus events
@@ -59,21 +70,14 @@
 
 **Implementation of the following pages:**
 - Other -> Bikes & Gear
-- Gallery -> Best Pictures
 - Admin Panel -> Yearly Albums
 - Other -> Weather (embed from another site)
 - Other -> Statistics (basic)   
 
 **Improvement of the following pages:**
-- Photo Map (design page and add filters)
-- Image Carousel
-    - Set album cover picture
-    - Set Favorite
-    - Set access level
+- Photo Map (TODO: design page structure and functionality)
 
 **Functionality:**
-- Set personal favorite pictures
-- Set access level for pictures
 - Responsive design
 
 **Content:**
