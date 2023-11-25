@@ -16,7 +16,7 @@ Fields:
     - 0: one-day
     - 1: multi-day
     - 2: long-haul
-- name (VARCHAR)
+- title (VARCHAR)
 - start_date (TIMESTAMP WITHOUT TIME ZONE)
 - end_date (TIMESTAMP WITHOUT TIME ZONE, nullable for one-day tours)
 - distance (FLOAT)
@@ -29,7 +29,6 @@ Fields:
 - uphill (FLOAT)
 - min_altitude (SMALLINT)
 - max_altitude (SMALLINT)
-- altitude_range (VARCHAR)
 - album_cover_pic_id (INT, foreign key referencing pictures)
 
 **pictures table**
