@@ -15,6 +15,7 @@
 
 ## Backend
 - [Environment Configuration](https://github.com/jandevel/zvezdochka/wiki/Backend-Environment)
+- [Upload Event Logic](https://github.com/jandevel/zvezdochka/wiki/Backend-Upload-Event.md)
 
 ## Database
 - [Database](https://github.com/jandevel/zvezdochka/wiki/Database)
